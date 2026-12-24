@@ -10,8 +10,6 @@ source:
     - {{ cran_mirror }}/src/contrib/seqminer_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/seqminer/seqminer_{{ version }}.tar.gz
   sha256: 8e773b459a8109f4a8c9e2087a87ceb3bc652eca5073fa1d670e4e6cc853b1e8
-  patches:
-    - patch  # [not win]
 
 build:
   number: 0
